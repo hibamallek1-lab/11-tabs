@@ -1,0 +1,138 @@
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background: #f1f5f8;
+  color: #102a42;
+  line-height: 1.5;
+}
+
+h2 {
+  letter-spacing: 3px;
+  text-transform: capitalize;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  font-size: 2rem;
+}
+
+h4 {
+  letter-spacing: 2px;
+  text-transform: capitalize;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+p {
+  margin-bottom: 1.25rem;
+  color: #617d98;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding: 0 1rem;
+}
+
+.title p {
+  width: 90%;
+  max-width: 35rem;
+  margin: 0 auto;
+}
+
+.about-center {
+  width: 90vw;
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2rem;
+}
+
+.about-img {
+  justify-self: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+.about-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.25rem;
+}
+
+.about {
+  background: #fff;
+  border-radius: 0.25rem;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid #dbe7f0;
+}
+
+.tab-btn {
+  padding: 0.75rem 0;
+  border-color: transparent;
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  font-size: 1rem;
+  background: #dbe7f0;
+  cursor: pointer;
+  transition: all 0.3s linear;
+  font-family: inherit;
+  color: #102a42;
+}
+
+.tab-btn:hover:not(.active) {
+  background: #e8f4fd;
+  color: #49a6e9;
+}
+
+.tab-btn.active {
+  background: #fff;
+  font-weight: 600;
+}
+
+.content {
+  display: none;
+}
+
+.content.active {
+  display: block;
+  padding-top: 1.25rem;
+}
+
+.content ul li {
+  color: #617d98;
+  margin-bottom: 0.5rem;
+  padding-left: 0.25rem;
+}
+
+@media screen and (min-width: 920px) {
+  .about-center {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .about-img {
+    max-width: none;
+  }
+}
